@@ -2,4 +2,4 @@ These scripts contain files allowing a local library to setup a library inventor
 
 # Troubleshooting php PDO
 You may run into difficulty implementing a php page which connects to your library's Sierra postgres database. Here are some tips for troubleshooting php. 
-1. Make sure that the PDO_pgsql.so/.dll file is installed and configured correctly on your web server. This allows the pgsql driver to run queries.
+1. Make sure that the PDO_pgsql.so/.dll file is installed and configured correctly on your web server. This allows the pgsql driver to run queries. This extension is viewable in your php.ini file and corresponding /etc/php.d directory. Look for the pdo_pgsql.ini file in this directory, on a linux server.
