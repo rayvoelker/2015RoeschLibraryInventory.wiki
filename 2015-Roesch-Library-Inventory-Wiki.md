@@ -1,0 +1,5 @@
+These scripts contain files allowing a local library to setup a library inventory in Google sheets. Using this method, you will enable a Google sheet to accept the scanning of a library book barcode. Based on a Google app script triggered to onEdit(), any newly scanned barcode will be sent to inventory_barcode.php you have setup on a local web server at your library, setup to accept a REST based library barcode. Using the barcode passed at the end of URL, this inventory_barcode.php contains code which will attempt to run a postgreSQL query against your Innovative Sierra postgres database. In the code comments of inventory_barcode.php you will find a template for either configuring your Sierra database credentials into inventory_barcode.php or for including an additional file containing your credentials in another credentials.php file. 
+
+# Troubleshooting php PDO
+You may run into difficulty implementing a php page which connects to your library's Sierra postgres database. Here are some tips for troubleshooting php. 
+1. Make sure that the PDO_pgsql.so/.dll file is installed and configured correctly on your web server. This allows the pgsql driver to run queries.
